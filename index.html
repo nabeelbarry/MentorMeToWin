@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MentorMe – Mentoring for the UoP community</title>
+<meta name="description" content="A professional network for UoP students and lecturers. Browse mentors by faculty, connect, or ask anonymously.">
+<meta name="theme-color" content="#0B3C49">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="logo" href="#"><img src="assets/favicon.svg" alt="" width="34" height="34">Mentor<b>Me</b></a>
+      <nav aria-label="Main"><a href="#mentors">Mentors</a><a href="#how">How it works</a><a href="#ask">Ask a question</a><a href="#join">Join as a mentor</a></nav>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1>Your professional network at UoP.</h1>
+        <p class="lead">Find lecturers and experienced mentors in your faculty, connect with them, and get guidance on your studies, research and career. Prefer to ask privately? Send your question anonymously and an expert replies by email.</p>
+        <div class="cta"><a class="btn" href="#mentors">Browse mentors</a><a class="btn ghost" href="#ask">Ask anonymously</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="240" cy="210" r="190" fill="#1FA6A0" opacity=".28"/>
+          <circle cx="240" cy="210" r="130" fill="#F5B82E" opacity=".9"/>
+          <path d="M110 250 C170 120 310 120 370 250" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="3 10" stroke-linecap="round"/>
+          <g><circle cx="150" cy="215" r="34" fill="#EAF4F3"/><rect x="104" y="256" width="92" height="104" rx="46" fill="#1FA6A0"/></g>
+          <g><circle cx="330" cy="195" r="34" fill="#0B3C49"/><rect x="284" y="236" width="92" height="124" rx="46" fill="#E8707A"/></g>
+          <g><rect x="60" y="70" width="150" height="62" rx="18" fill="#fff"/><path d="M96 132l-8 20 28-20z" fill="#fff"/><rect x="80" y="90" width="90" height="8" rx="4" fill="#0B3C49"/><rect x="80" y="108" width="60" height="8" rx="4" fill="#1FA6A0"/></g>
+          <g><rect x="290" y="40" width="140" height="58" rx="18" fill="#0B3C49" stroke="#fff" stroke-width="2"/><path d="M394 98l8 20-28-20z" fill="#0B3C49"/><rect x="308" y="58" width="84" height="8" rx="4" fill="#F5B82E"/><rect x="308" y="74" width="56" height="8" rx="4" fill="#fff"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>Built for your campus</h2>
+      <p class="sub">A trusted place for students, lecturers and alumni to learn from each other.</p>
+      <div class="why">
+        <div>
+          <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#1FA6A0"/><path d="M22 10l10 4v8c0 7-4 11-10 13-6-2-10-6-10-13v-8z" fill="#fff"/></svg>
+          <h3>Ask without worry</h3><p>Send questions anonymously. Mentors reply to your email only.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#F5B82E"/><circle cx="16" cy="18" r="5" fill="#0B3C49"/><circle cx="29" cy="18" r="5" fill="#0B3C49" opacity=".7"/><path d="M7 33c1-7 17-7 18 0zM20 33c1-6 16-6 17 0z" fill="#0B3C49"/></svg>
+          <h3>People from your faculty</h3><p>Lecturers, alumni and senior students who know your field.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#E8707A"/><path d="M12 30V14h20v12H21l-6 5v-5z" fill="#fff"/></svg>
+          <h3>Real conversations</h3><p>Connect once, then continue by email. No noise, just guidance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mentors">
+    <div class="wrap">
+      <h2>Find a mentor</h2>
+      <p class="sub">Search by name, expertise or topic, or filter by faculty and role.</p>
+      <div class="filters">
+        <div><label for="s">Search</label><input id="s" type="search" placeholder="e.g. research methods, internships" autocomplete="off"></div>
+        <div><label for="ff">Faculty</label><select id="ff"><option value="">All faculties</option></select></div>
+        <div><label for="fr">Role</label><select id="fr"><option value="">All roles</option></select></div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="none" hidden>No mentors match yet. Try another filter, or ask a question and we'll find someone for you.</p>
+      <p class="note">Profiles shown are sample entries. Replace them with real mentors in script.js.</p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="sub">From question to conversation in three steps.</p>
+      <ol class="steps">
+        <li><h3>Find your people</h3><p>Browse mentors by faculty, role and expertise.</p></li>
+        <li><h3>Connect or ask</h3><p>Send a request to a mentor, or tick anonymous and we won't ask for your name.</p></li>
+        <li><h3>Get guidance</h3><p>Your mentor replies by email and you take the conversation from there.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="ask">
+    <div class="wrap">
+      <div class="formwrap">
+        <div><h2>Connect or ask a question</h2><p class="sub">Open to students, lecturers and alumni. The more detail you share, the better the answer.</p></div>
+        <form id="f1" novalidate>
+          <div class="field"><label for="who">I am a</label><select id="who" name="asker_role"><option>Student</option><option>Lecturer</option><option>Alumnus / alumna</option></select></div>
+          <div class="field"><label for="fac">Faculty</label><select id="fac" name="faculty" required><option value="">Select a faculty</option></select></div>
+          <div class="field"><label for="mentor">Who would you like to ask?</label><select id="mentor" name="mentor"><option value="">Any mentor in this faculty</option></select></div>
+          <div class="check"><input type="checkbox" id="anon" name="anonymous"><div><label for="anon">Keep me anonymous</label><p class="note">We won't ask for your name. The mentor replies to your email only.</p></div></div>
+          <div class="field" id="nf"><label for="nm">Your name</label><input type="text" id="nm" name="name" autocomplete="name"></div>
+          <div class="field"><label for="em">Email for the reply</label><input type="email" id="em" name="email" autocomplete="email" required><p class="note" id="emnote">Use your university email.</p></div>
+          <div class="field"><label for="qs">What do you need help with?</label><textarea id="qs" name="question" required></textarea></div>
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn" type="submit">Send</button>
+          <p class="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="formwrap dark">
+        <div><h2>Join as a mentor</h2><p class="sub">Lecturers, alumni, postgraduates and senior students can share their experience. We review each profile before it goes live.</p></div>
+        <form id="f2" novalidate>
+          <div class="field"><label for="jn">Full name</label><input type="text" id="jn" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="je">University email</label><input type="email" id="je" name="email" autocomplete="email" required></div>
+          <div class="field"><label for="jr">Role</label><select id="jr" name="role" required><option value="">Select a role</option></select></div>
+          <div class="field"><label for="jf">Faculty</label><select id="jf" name="faculty" required><option value="">Select a faculty</option></select></div>
+          <div class="field"><label for="jx">Areas you can mentor on</label><input type="text" id="jx" name="expertise" placeholder="e.g. research writing, career planning" required></div>
+          <div class="field"><label for="jb">Short bio</label><textarea id="jb" name="bio" required></textarea></div>
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn" type="submit">Apply to mentor</button>
+          <p class="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© MentorMe · mentormetowin.com</span><span>A mentoring network for the UoP community.</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
